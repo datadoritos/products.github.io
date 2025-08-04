@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Google Font: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Slick CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+</head>
+<body>
+    
+<!-- Start Navbar -->
+
+<header>
+  <nav class="navbar">
+    <div class="logo">Maaz Ahmad</div>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#signup">Sign Up</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<!-- End Navbar -->
+
+<!-- Start Hero Section -->
+
+<section class="hero" id="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1 data-aos="fade-up">Unleash Your Product's <span class="glow-text">Power</span></h1>
+      <p data-aos="fade-up" data-aos-delay="200">Beautiful. Functional. Built to Perform.</p>
+      <a href="#features" class="hero-btn" data-aos="zoom-in" data-aos-delay="400">Get Started</a>
+    </div>
+    <div class="hero-image" data-aos="fade-left" data-aos-delay="600">
+        <img src="assets/images/hero-banner.jpg" alt="Product Preview" />
+    </div>
+  </div>
+</section>
+
+<!-- End Hero Section -->
+
+<!-- Start Features Section -->
+
+<section class="features-section" id="features">
+  <div class="features-container">
+    <h2 class="section-title" data-aos="fade-up">Powerful Features</h2>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="150">
+      Designed to impress, built to perform — every feature crafted for excellence.
+    </p>
+
+    <div class="features-grid">
+      <!-- Feature 1 -->
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="feature-icon">
+          <i class="fas fa-bolt"></i>
+        </div>
+        <h3>Lightning Fast</h3>
+        <p>Optimized for speed and performance so your site never keeps users waiting.</p>
+      </div>
+
+      <!-- Feature 2 -->
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="feature-icon">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <h3>Secure by Design</h3>
+        <p>Built with industry-standard security practices to keep data safe and sound.</p>
+      </div>
+
+      <!-- Feature 3 -->
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="600">
+        <div class="feature-icon">
+          <i class="fas fa-mobile-alt"></i>
+        </div>
+        <h3>Fully Responsive</h3>
+        <p>Looks stunning on every screen, from desktops to tablets and mobile devices.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- End Features Section -->
+
+<!-- Start Pricing Section -->
+
+<section class="pricing-section" id="pricing">
+  <div class="container">
+    <h2 class="section-title" data-aos="fade-up">Simple, Transparent Pricing</h2>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+      Choose the plan that suits your needs — no hidden fees, just results.
+    </p>
+    <div class="billing-toggle" data-aos="fade-up" data-aos-delay="100">
+        <span>Monthly</span>
+        <label class="switch">
+            <input type="checkbox" id="billingToggle">
+            <span class="slider"></span>
+        </label>
+        <span>Yearly</span>
+    </div>
+
+    <div class="pricing-cards">
+
+      <!-- Basic Plan -->
+      <div class="pricing-card" data-aos="zoom-in-up" data-aos-delay="200">
+        <h3>Basic</h3>
+        <p class="price">$19<span>/mo</span></p>
+        <ul>
+            <li><i class="fas fa-check-circle"></i> 1 Project</li>
+            <li><i class="fas fa-check-circle"></i> Basic Support</li>
+            <li><i class="fas fa-check-circle"></i> Limited Features</li>
+        </ul>
+
+        <a href="#" class="pricing-btn">Choose Basic</a>
+        <div class="payment-logos">
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-cc-paypal"></i>
+            <i class="fab fa-cc-stripe"></i>
+        </div>
+
+
+      </div>
+
+      <!-- Pro Plan (Highlighted) -->
+      <div class="pricing-card Popular" data-aos="zoom-in-up" data-aos-delay="400">
+        <div class="badge">Most Popular</div>
+        <h3>Pro</h3>
+        <p class="price">$49<span>/mo</span></p>
+        <ul>
+            <li><i class="fas fa-check-circle"></i> 5 Project</li>
+            <li><i class="fas fa-check-circle"></i> Priorty Support</li>
+            <li><i class="fas fa-check-circle"></i> Limited Features</li>
+        </ul>
+        <a href="#" class="pricing-btn highlight">Choose Pro</a>
+        <div class="payment-logos">
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-cc-paypal"></i>
+            <i class="fab fa-cc-stripe"></i>
+        </div>
+
+      </div>
+
+      <!-- Elite Plan -->
+      <div class="pricing-card" data-aos="zoom-in-up" data-aos-delay="600">
+        <h3>Elite</h3>
+        <p class="price">$99<span>/mo</span></p>
+        <ul>
+            <li><i class="fas fa-check-circle"></i> Unlimited Project</li>
+            <li><i class="fas fa-check-circle"></i> Basic Support</li>
+            <li><i class="fas fa-check-circle"></i> Limited Features</li>  
+        </ul>
+        <a href="#" class="pricing-btn">Choose Elite</a>
+        <div class="payment-logos">
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-cc-paypal"></i>
+            <i class="fab fa-cc-stripe"></i>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- End Pricing Section -->
+
+<!-- Start Testimonial Section -->
+
+<section class="testimonial-section" id="testimonials">
+  <div class="testimonial-container">
+    <h2 class="section-title" data-aos="fade-up">What Our Clients Say</h2>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+      Real feedback from people who’ve experienced the magic of our work.
+    </p>
+
+    <div class="testimonial-slider" data-aos="fade-up" data-aos-delay="200">
+
+      <!-- Testimonial Slide 1 -->
+      <div class="testimonial-card">
+        <div class="testimonial-content">
+          <p>"Absolutely phenomenal work! The website turned out even better than we imagined. Highly recommend Maaz."</p>
+        </div>
+        <div class="testimonial-info">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Ali Raza">
+          <div>
+            <h4>Ali Raza</h4>
+            <span>CEO, Raza Studios</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial Slide 2 -->
+      <div class="testimonial-card">
+        <div class="testimonial-content">
+          <p>"The design, the responsiveness, the animations — all top-notch. I was blown away by the professionalism."</p>
+        </div>
+        <div class="testimonial-info">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sara Malik">
+          <div>
+            <h4>Sara Malik</h4>
+            <span>Founder, FemTech</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial Slide 3 -->
+      <div class="testimonial-card">
+        <div class="testimonial-content">
+          <p>"Working with Maaz was smooth and productive. His attention to detail made our product shine."</p>
+        </div>
+        <div class="testimonial-info">
+          <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="John Ibrahim">
+          <div>
+            <h4>John Ibrahim</h4>
+            <span>Product Manager, Liquid Dubai</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- End Testimonial Section -->
+
+<!-- Start Signup Form -->
+
+<section class="signup-section" id="signup">
+  <div class="signup-container" data-aos="fade-up">
+    <h2 class="signup-title">Start Your Journey With Us</h2>
+    <p class="signup-subtitle">Subscribe now and stay updated with our latest products, features, and offers.</p>
+
+    <form class="signup-form">
+      <div class="form-group">
+        <input type="text" required>
+        <label>Name</label>
+      </div>
+
+      <div class="form-group">
+        <input type="email" required>
+        <label>Email Address</label>
+      </div>
+
+      <button type="submit" class="signup-btn">Join Now</button>
+    </form>
+  </div>
+</section>
+
+<!-- End Signup Form -->
+
+<!-- Start FAQ Section -->
+
+<section class="faq-section" id="faq">
+  <div class="faq-container" data-aos="fade-up">
+    <h2 class="faq-title">Frequently Asked Questions</h2>
+    <p class="faq-subtitle">Clear answers with a modern experience. Tap to explore!</p>
+
+    <div class="faq-accordion">
+
+      <!-- FAQ Item 1 -->
+      <div class="faq-item">
+        <button class="faq-question" data-faq="1">
+          <i class="fas fa-code"></i>
+          What services do you offer?
+          <span class="faq-toggle-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>I specialize in front-end development, WordPress, Shopify, UI/UX design, and fully responsive websites with custom animation.</p>
+        </div>
+      </div>
+
+      <!-- FAQ Item 2 -->
+      <div class="faq-item">
+        <button class="faq-question" data-faq="2">
+          <i class="fas fa-mobile-alt"></i>
+          Are your websites mobile-friendly?
+          <span class="faq-toggle-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes! Every project is mobile-first, ensuring responsiveness across all modern devices and screen sizes.</p>
+        </div>
+      </div>
+
+      <!-- FAQ Item 3 -->
+      <div class="faq-item">
+        <button class="faq-question" data-faq="3">
+          <i class="fas fa-clock"></i>
+          How long does it take to finish a site?
+          <span class="faq-toggle-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Depending on complexity, most websites take 3–10 days. Urgent delivery is available.</p>
+        </div>
+      </div>
+
+      <!-- FAQ Item 4 -->
+      <div class="faq-item">
+        <button class="faq-question" data-faq="4">
+          <i class="fas fa-globe"></i>
+          Do you work internationally?
+          <span class="faq-toggle-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Absolutely. I’ve worked with clients across UAE, UK, USA and more. We connect via Zoom, WhatsApp or email.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- End FAQ Section -->
+
+<!-- Start Footer -->
+
+<footer class="footer-section" id="footer">
+  <div class="footer-container" data-aos="fade-up">
+
+    <!-- Footer Grid -->
+    <div class="footer-grid">
+
+      <!-- Logo & Intro -->
+      <div class="footer-column">
+        <h3 class="footer-logo">Maaz<span>Ahmad</span></h3>
+        <p class="footer-desc">
+          Crafting websites that blend code with creativity. Let’s build something extraordinary together.
+        </p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-column">
+        <h4>Contact Me</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-envelope"></i> email@maaz.dev</li>
+          <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+          <li><i class="fas fa-map-marker-alt"></i> Rahim Yar Khan, Pakistan</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 <span>Maaz Ahmad</span>. All rights reserved.</p>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- End Footer  -->
+
+<!-- jQuery + Slick JS -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
